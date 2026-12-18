@@ -281,3 +281,129 @@ body {
 .glow-btn.secondary:hover {
   background: rgba(255, 255, 255, 0.22);
 }
+
+/* Visual refinement: cinematic depth, cleaner glass and better small-screen layout. */
+body {
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(30, 43, 78, .22), transparent 48%),
+    #02030a;
+}
+#canvas-container canvas { display:block; }
+.music-btn {
+  border-color: rgba(214, 225, 255, .22);
+  background: rgba(8, 13, 29, .58);
+  box-shadow: 0 8px 28px rgba(0,0,0,.28), inset 0 1px 0 rgba(255,255,255,.08);
+  backdrop-filter: blur(18px);
+}
+.music-btn:hover {
+  background: rgba(37, 52, 85, .76);
+  border-color: rgba(255, 215, 155, .5);
+}
+.overlay {
+  align-items: flex-end;
+  padding: 0 20px clamp(22px, 6vh, 64px);
+  background: linear-gradient(180deg, transparent 35%, rgba(2,4,12,.10) 62%, rgba(2,4,12,.45));
+}
+.glass-card {
+  background:
+    linear-gradient(145deg, rgba(24, 31, 55, .78), rgba(12, 13, 29, .82)),
+    rgba(8, 12, 25, .82);
+  border: 1px solid rgba(218, 226, 255, .22);
+  border-radius: 25px;
+  padding: 2rem 2.25rem;
+  box-shadow:
+    0 28px 90px rgba(0,0,0,.58),
+    0 0 55px rgba(70, 100, 170, .12),
+    inset 0 1px 0 rgba(255,255,255,.11);
+}
+.glass-card::before {
+  height: 2px;
+  opacity: .8;
+  background: linear-gradient(90deg, transparent, #d8b77d 22%, #e9d7b5 50%, #a9c9e9 78%, transparent);
+}
+.org-logo {
+  width: 104px;
+  filter: drop-shadow(0 8px 22px rgba(230,190,120,.18));
+}
+.org-badge {
+  color: #e8d2a9;
+  background: rgba(224, 193, 139, .08);
+  border-color: rgba(224, 193, 139, .24);
+  letter-spacing: 0;
+}
+.glass-card h1, .glass-card h2 {
+  color: #f4e4c8;
+  text-shadow: 0 3px 24px rgba(211, 174, 115, .2);
+}
+.glass-card p { color: rgba(231,237,250,.88); }
+#fortune-text {
+  background: rgba(3, 8, 20, .30);
+  border: 1px solid rgba(214, 224, 248, .13);
+  border-radius: 17px;
+}
+.poem-text { color: #f8edda; }
+.interpretation-text {
+  border-top-color: rgba(218, 226, 255, .16);
+  color: rgba(222,231,246,.88);
+}
+.badge {
+  color: #f1d6a7;
+  background: rgba(199, 153, 89, .12);
+  border-color: rgba(226, 190, 133, .32);
+}
+.glow-btn {
+  background: linear-gradient(135deg, #a87942, #d1a96e);
+  color: #17131a;
+  box-shadow: 0 8px 26px rgba(173, 127, 69, .22), inset 0 1px 0 rgba(255,255,255,.28);
+}
+.glow-btn:hover {
+  box-shadow: 0 12px 34px rgba(173, 127, 69, .32), inset 0 1px 0 rgba(255,255,255,.32);
+}
+.glow-btn.secondary {
+  color: #f3e8d5;
+  background: rgba(255,255,255,.075);
+  border-color: rgba(255,255,255,.2);
+}
+.glow-btn.secondary:hover { background: rgba(255,255,255,.13); }
+@media (max-width: 600px) {
+  .overlay { padding: 0 12px 18px; }
+  .glass-card { padding: 1.45rem 1.2rem; border-radius: 21px; }
+  .org-logo { width: 82px; margin-bottom: .65rem; }
+  .org-badge { font-size: .74rem; padding: .3rem .7rem; margin-bottom: .75rem; }
+  .glass-card h1, .glass-card h2 { font-size: 1.55rem; margin-bottom: .55rem; }
+  .glass-card p { font-size: .94rem; line-height: 1.85; margin-bottom: 1rem; }
+  #fortune-text { padding: .75rem .8rem; margin: .35rem 0 1rem; }
+  .poem-text { font-size: 1.12rem; line-height: 2.2; }
+  .interpretation-text { font-size: .92rem; }
+  .glow-btn { padding: .75rem 1.7rem; font-size: .98rem; }
+  .music-btn { top: 13px; left: 13px; width: 40px; height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
+
+/* CINEMATIC SPACE FINISH */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 48%, transparent 42%, rgba(0, 2, 10, .28) 100%),
+    linear-gradient(180deg, rgba(2, 5, 16, .12), transparent 24%, transparent 72%, rgba(2, 4, 13, .24));
+}
+#canvas-container { background: radial-gradient(ellipse at 50% 48%, #10182a 0%, #050914 48%, #010208 100%); }
+#canvas-container canvas { filter: saturate(1.08) contrast(1.035); }
+.glass-card {
+  border-color: rgba(190, 211, 246, .2);
+  background: linear-gradient(150deg, rgba(13, 22, 42, .82), rgba(7, 10, 23, .88));
+  box-shadow: 0 30px 100px rgba(0,0,0,.68), 0 0 70px rgba(80,125,190,.1), inset 0 1px rgba(255,255,255,.12);
+}
+.glass-card::before { background: linear-gradient(90deg, transparent, #7e9fc9 24%, #e5c994 50%, #7e9fc9 76%, transparent); }
+.org-badge { color: #d9c69f; background: rgba(185,155,104,.08); border-color: rgba(210,185,139,.23); }
+.glass-card h1, .glass-card h2 { color: #f1e7d4; text-shadow: 0 2px 28px rgba(151,183,224,.16); }
+#fortune-text { background: rgba(3,8,20,.48); border-color: rgba(165,190,226,.16); }
+.badge { color: #e7d2a9; background: rgba(140,169,208,.1); border-color: rgba(166,194,231,.26); }
+.glow-btn { background: linear-gradient(135deg, #c5a36e, #e2c894); color: #111827; }
+.glow-btn.secondary { background: rgba(152,178,216,.1); border: 1px solid rgba(190,211,246,.2); color: #e8edf7; }
